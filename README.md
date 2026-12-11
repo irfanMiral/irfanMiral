@@ -106,10 +106,10 @@ Open to remote DevOps / SRE contracts and consulting. Reach out via
 ### 📝 Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Visual Regression Tests in CI with Playwright, Without the Flakiness](https://irfanmiral.com/blog/visual-regression-tests-in-ci) — Dec 11, 2026
+- [Upgrading a Next.js Site to Node 26, React 19.3 and TypeScript 7](https://irfanmiral.com/blog/upgrading-nextjs-site-node-26-react-typescript-7) — Dec 10, 2026
+- [Pi-hole and Headscale on a Small VPS: A Fixed IP and Ad Blocking Anywhere](https://irfanmiral.com/blog/pihole-and-headscale-on-a-small-vps) — Dec 08, 2026
+- [Keeping the Real Client IP Behind Cloudflare, DNAT and HAProxy](https://irfanmiral.com/blog/real-client-ip-behind-cloudflare-and-dnat) — Nov 27, 2026
 - [Relocating to Munich on Germany&#39;s Opportunity Card](https://irfanmiral.com/blog/relocating-to-munich-opportunity-card) — Aug 15, 2026
-- [Questions I Ask Before Recommending a VPS Provider](https://irfanmiral.com/blog/questions-i-ask-before-recommending-a-vps-provider) — Aug 11, 2026
-- [Self-Hosting Nextcloud: What I Set Up Differently From the Defaults](https://irfanmiral.com/blog/self-hosting-nextcloud) — Aug 04, 2026
-- [Why ModSecurity Goes on Every Client Server by Default](https://irfanmiral.com/blog/why-modsecurity-goes-on-every-client-server-by-default) — Jul 28, 2026
-- [Redis as a Cache vs Redis as a Database](https://irfanmiral.com/blog/redis-as-a-cache-vs-redis-as-a-database) — Jul 22, 2026
 
 <!-- BLOG-POST-LIST:END -->
